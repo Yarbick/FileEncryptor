@@ -14,6 +14,7 @@ file(GLOB_RECURSE SOURCES
         "src/*.cpp"
         "src/*.h"
         "src/*.ui"
+        "src/*.qrc"
 )
 
 add_executable(FileEncryptor ${SOURCES})

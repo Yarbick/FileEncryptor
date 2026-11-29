@@ -1,0 +1,186 @@
+/* Основной фон окна — глубокий чёрный */
+QMainWindow, QWidget#centralwidget {
+    background-color: #0e0e0e;
+    color: #ffffff;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 16px;
+}
+
+/* Отдельные секции (блоки) — немного светлее основного фона */
+QFrame#headerFrame,
+QFrame#pathFrame,
+QFrame#algorithmsFrame,
+QWidget#keyInputWidget,
+QFrame#buttonsFrame {
+    background-color: #171717;
+    border: 1px solid #262626;
+    border-radius: 10px;
+}
+
+/* Шапка приложения */
+QLabel#programNameLabel {
+    font-size: 26px;
+    font-weight: bold;
+    color: #ffffff;
+    padding-left: 8px;
+}
+
+/* Обычный текст и подписи */
+QLabel {
+    color: #ffffff;
+    font-size: 16px;
+}
+
+QLabel#infoHBALabel {
+    color: #a3a3a3;
+    font-size: 14px;
+    padding: 4px;
+}
+
+/* Текст с инструкциями для ввода */
+QLabel#fileInputLabel, QLabel#dirInputLabel, QLabel#keyInputLabel {
+    font-weight: bold;
+}
+
+/* Поля ввода путей и ключа */
+QLineEdit {
+    background-color: #222222;
+    border: 1px solid #363636;
+    border-radius: 6px;
+    padding: 8px 12px;
+    font-size: 15px;
+    color: #ffffff;
+    selection-background-color: #ffffff;
+    selection-color: #121212;
+}
+
+QLineEdit:focus {
+    border: 1px solid #ffffff;
+}
+
+/* Карточки алгоритмов (чуть светлее подложки algorithmsFrame) */
+QFrame#cardDA, QFrame#cardTA, QFrame#cardSTA {
+    background-color: #212121;
+    border: 2px solid #333333;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+QFrame#cardDA:hover, QFrame#cardTA:hover, QFrame#cardSTA:hover {
+    border-color: #666666;
+    background-color: #282828;
+}
+
+QFrame#cardDA[selected="true"],
+QFrame#cardTA[selected="true"],
+QFrame#cardSTA[selected="true"] {
+    border-color: #ffffff;
+    background-color: #2d2d2d;
+}
+
+QFrame#cardDA[pressed="true"],
+QFrame#cardTA[pressed="true"],
+QFrame#cardSTA[pressed="true"] {
+    background-color: #383838;
+    border-color: #aaaaaa;
+}
+
+
+/* Заголовки и метрики внутри карточек */
+QLabel#nameDALabel, QLabel#nameTALabel, QLabel#nameSTALabel {
+    font-size: 19px;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+QLabel#infoDALabel, QLabel#infoTALabel, QLabel#infoSTALabel {
+    font-size: 15px;
+    color: #e5e5e5;
+}
+
+/* Цветные акценты только для безопасности и расширения памяти */
+QLabel#safetyDALabel, QLabel#safetyTALabel, QLabel#safetySTALabel {
+    font-size: 15px;
+    font-weight: bold;
+    color: #4ade80;
+}
+
+QLabel#expansionDALabel, QLabel#expansionTALabel, QLabel#expansionSTALabel {
+    font-size: 15px;
+    font-weight: bold;
+    color: #fbbf24;
+}
+
+/* Обычные кнопки ("Обзор") */
+QPushButton {
+    background-color: #292929;
+    color: #ffffff;
+    border: 1px solid #3f3f3f;
+    border-radius: 6px;
+    padding: 8px 16px;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+QPushButton:hover {
+    background-color: #383838;
+    border-color: #606060;
+}
+
+QPushButton:pressed {
+    background-color: #4a4a4a;
+}
+
+/* Кнопки выбора режима (Шифрование / Дешифрование) */
+QPushButton#encryptPushButton, QPushButton#decryptPushButton {
+    background-color: #212121;
+    border: 1px solid #363636;
+    color: #cccccc;
+    font-size: 16px;
+    padding: 11px;
+}
+
+QPushButton#encryptPushButton:hover, QPushButton#decryptPushButton:hover {
+    background-color: #2b2b2b;
+    border-color: #555555;
+    color: #ffffff;
+}
+
+QPushButton#encryptPushButton:pressed, QPushButton#decryptPushButton:pressed {
+    background-color: #383838;
+}
+
+QPushButton#encryptPushButton:checked, QPushButton#decryptPushButton:checked {
+    background-color: #2e2e2e;
+    border: 2px solid #ffffff;
+    color: #ffffff;
+}
+
+/* Главная кнопка "Запустить" */
+QPushButton#runPushButton {
+    background-color: #ffffff;
+    color: #121212;
+    border: none;
+    font-size: 17px;
+    font-weight: bold;
+    padding: 11px;
+}
+
+QPushButton#runPushButton:hover {
+    background-color: #e5e5e5;
+}
+
+QPushButton#runPushButton:pressed {
+    background-color: #cccccc;
+}
+
+/* Всплывающие окна QMessageBox */
+QMessageBox {
+    background-color: #171717;
+    color: #ffffff;
+}
+
+QMessageBox QLabel {
+    color: #ffffff;
+    font-size: 15px;
+}
