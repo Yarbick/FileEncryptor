@@ -1,6 +1,7 @@
 #pragma once
 
 #include <string>
+#include <cstdint>
 
 
 /// Расширение для зашифрованных файлов (File ENCrypted)

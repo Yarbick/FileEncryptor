@@ -78,6 +78,14 @@ QFrame#cardSTA[selected="true"] {
     background-color: #2d2d2d;
 }
 
+QFrame#cardDA[pressed="true"],
+QFrame#cardTA[pressed="true"],
+QFrame#cardSTA[pressed="true"] {
+    background-color: #383838;
+    border-color: #aaaaaa;
+}
+
+
 /* Заголовки и метрики внутри карточек */
 QLabel#nameDALabel, QLabel#nameTALabel, QLabel#nameSTALabel {
     font-size: 19px;
@@ -130,6 +138,16 @@ QPushButton#encryptPushButton, QPushButton#decryptPushButton {
     color: #cccccc;
     font-size: 16px;
     padding: 11px;
+}
+
+QPushButton#encryptPushButton:hover, QPushButton#decryptPushButton:hover {
+    background-color: #2b2b2b;
+    border-color: #555555;
+    color: #ffffff;
+}
+
+QPushButton#encryptPushButton:pressed, QPushButton#decryptPushButton:pressed {
+    background-color: #383838;
 }
 
 QPushButton#encryptPushButton:checked, QPushButton#decryptPushButton:checked {
